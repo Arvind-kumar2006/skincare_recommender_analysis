@@ -23,7 +23,26 @@ The system returns a complete 4-step routine — Cleanser → Treatment → Mois
 
 ---
 
-## 3. System Architecture
+## 3. Technologies Used
+
+| Layer | Technology | Version | Purpose |
+|---|---|---|---|
+| **Language** | Python | 3.14 | Backend engine |
+| **API framework** | FastAPI | 0.115 | REST API, request validation, lifespan management |
+| **ASGI server** | Uvicorn | 0.34 | Production-grade async server |
+| **ML / NLP** | scikit-learn | 1.6 | TF-IDF vectorizer for ingredient scoring |
+| **Data** | pandas | 2.2 | Dataset loading, cleaning, normalization |
+| **LLM** | Google Gemini (`gemini-2.0-flash-lite`) | via google-genai SDK | Optional AI narrative generation |
+| **Frontend** | React 19 + Vite 8 | — | Single-page application |
+| **CSS** | Plain CSS (no framework) | — | Custom design system with CSS variables |
+| **Dataset** | Cosmetics Datasets (Kaggle / kingabzpro) | — | 1,472 products from Sephora catalog |
+| **Deployment — backend** | Render (free tier) | — | FastAPI container |
+| **Deployment — frontend** | Vercel | — | Static Vite build |
+| **Testing** | pytest | 8.4 | Unit + safety-recall tests |
+
+---
+
+## 4. System Architecture
 
 ```
 cosmetics_clean.csv

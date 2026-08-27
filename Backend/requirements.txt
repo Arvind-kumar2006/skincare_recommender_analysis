@@ -1,0 +1,9 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+starlette==0.46.2
+pandas==2.2.3
+scikit-learn==1.6.1
+google-genai==1.24.0
+python-dotenv==1.1.0
+pytest==8.4.1
+httpx==0.28.1

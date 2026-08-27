@@ -2,7 +2,11 @@
 
 Personalised 4-step skincare routines — ingredient-aware, allergen-safe, and powered by TF-IDF content matching over 1,472 real products.
 
-**Live demo:** _add URL after deployment_
+**Live demo:** https://skincare-recommender-analysis.vercel.app  
+**API docs:** https://skincare-recommender-analysis.onrender.com/docs  
+**Backend health:** https://skincare-recommender-analysis.onrender.com/health
+
+> ⏱ The backend runs on Render's free tier and sleeps after inactivity. The first request after a sleep period can take 30–60 seconds. The frontend shows a "Server is waking up…" message during this wait.
 
 ---
 
